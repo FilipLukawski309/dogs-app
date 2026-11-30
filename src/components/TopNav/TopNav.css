@@ -1,0 +1,29 @@
+.top-nav {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  gap: 16px;
+  padding: 20px 24px;
+  background-color: #263b2d;
+  color: white;
+}
+
+.top-nav a {
+  color: white;
+}
+
+.top-nav__title {
+  font-size: 22px;
+  font-weight: bold;
+  text-decoration: none;
+}
+
+.top-nav__links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
