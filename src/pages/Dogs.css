@@ -1,3 +1,23 @@
+.dogs-search {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  max-width: 400px;
+  margin-bottom: 24px;
+}
+
+.dogs-search label {
+  font-weight: bold;
+}
+
+.dogs-search input {
+  width: 100%;
+  padding: 12px;
+  font: inherit;
+  border: 1px solid #aabaaa;
+  border-radius: 8px;
+}
+
 .dogs-list {
   display: grid;
   grid-template-columns: repeat(auto-fill, minmax(min(100%, 240px), 1fr));
