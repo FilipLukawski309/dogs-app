@@ -1,0 +1,142 @@
+[
+  {
+    "id": 1,
+    "name": "Labrador retriever",
+    "weightKg": 30,
+    "pricePln": 4500,
+    "description": "Towarzyski i energiczny pies, który lubi spacery, zabawę i kontakt z ludźmi."
+  },
+  {
+    "id": 2,
+    "name": "Chihuahua",
+    "weightKg": 3,
+    "pricePln": 4000,
+    "description": "Mały i czujny pies, który mocno przywiązuje się do opiekuna."
+  },
+  {
+    "id": 3,
+    "name": "Owczarek niemiecki",
+    "weightKg": 35,
+    "pricePln": 4000,
+    "description": "Inteligentny i aktywny pies, który chętnie uczy się nowych poleceń."
+  },
+  {
+    "id": 4,
+    "name": "Golden retriever",
+    "weightKg": 30,
+    "pricePln": 5500,
+    "description": "Przyjazny pies, który lubi towarzystwo ludzi i wspólną aktywność."
+  },
+  {
+    "id": 5,
+    "name": "Yorkshire terrier",
+    "weightKg": 3,
+    "pricePln": 3500,
+    "description": "Niewielki i odważny pies o długiej sierści wymagającej regularnej pielęgnacji."
+  },
+  {
+    "id": 6,
+    "name": "Maltańczyk",
+    "weightKg": 4,
+    "pricePln": 4000,
+    "description": "Towarzyski pies o białej sierści, który lubi spędzać czas z opiekunem."
+  },
+  {
+    "id": 7,
+    "name": "Szpic miniaturowy",
+    "weightKg": 3,
+    "pricePln": 6500,
+    "description": "Mały i żywiołowy pies o puszystej sierści i czujnym usposobieniu."
+  },
+  {
+    "id": 8,
+    "name": "Papillon",
+    "weightKg": 5,
+    "pricePln": 5000,
+    "description": "Lekki i energiczny pies z charakterystycznymi uszami przypominającymi skrzydła motyla."
+  },
+  {
+    "id": 9,
+    "name": "Shih tzu",
+    "weightKg": 6,
+    "pricePln": 3500,
+    "description": "Nieduży pies do towarzystwa, którego długa sierść potrzebuje regularnego czesania."
+  },
+  {
+    "id": 10,
+    "name": "Mops",
+    "weightKg": 8,
+    "pricePln": 4000,
+    "description": "Towarzyski pies o krótkiej sierści i charakterystycznym pomarszczonym pysku."
+  },
+  {
+    "id": 11,
+    "name": "Jamnik standardowy",
+    "weightKg": 9,
+    "pricePln": 3500,
+    "description": "Ciekawski i odważny pies o wydłużonym tułowiu oraz krótkich łapach."
+  },
+  {
+    "id": 12,
+    "name": "Jack russell terrier",
+    "weightKg": 7,
+    "pricePln": 4000,
+    "description": "Bardzo energiczny pies, który potrzebuje ruchu i zajęć angażujących uwagę."
+  },
+  {
+    "id": 13,
+    "name": "Sznaucer miniaturowy",
+    "weightKg": 8,
+    "pricePln": 4500,
+    "description": "Czujny i ruchliwy pies z charakterystyczną brodą oraz szorstką sierścią."
+  },
+  {
+    "id": 14,
+    "name": "Cavalier king charles spaniel",
+    "weightKg": 8,
+    "pricePln": 6000,
+    "description": "Łagodny pies do towarzystwa, który lubi bliskość opiekuna i wspólne spacery."
+  },
+  {
+    "id": 15,
+    "name": "Terier szkocki",
+    "weightKg": 10,
+    "pricePln": 5000,
+    "description": "Niewielki i samodzielny pies o mocnej budowie oraz szorstkiej sierści."
+  },
+  {
+    "id": 16,
+    "name": "Beagle",
+    "weightKg": 14,
+    "pricePln": 4000,
+    "description": "Wesoły i ciekawski pies gończy, który chętnie podąża za interesującymi zapachami."
+  },
+  {
+    "id": 17,
+    "name": "Border collie",
+    "weightKg": 18,
+    "pricePln": 5000,
+    "description": "Inteligentny i aktywny pies pasterski, który potrzebuje ruchu oraz nauki."
+  },
+  {
+    "id": 18,
+    "name": "Husky syberyjski",
+    "weightKg": 23,
+    "pricePln": 4500,
+    "description": "Wytrzymały i energiczny pies zaprzęgowy o gęstej sierści."
+  },
+  {
+    "id": 19,
+    "name": "Berneński pies pasterski",
+    "weightKg": 45,
+    "pricePln": 6000,
+    "description": "Duży pies o trójkolorowej sierści, który lubi przebywać ze swoją rodziną."
+  },
+  {
+    "id": 20,
+    "name": "Dalmatyńczyk",
+    "weightKg": 25,
+    "pricePln": 5000,
+    "description": "Aktywny pies o krótkiej, białej sierści pokrytej charakterystycznymi cętkami."
+  }
+]
