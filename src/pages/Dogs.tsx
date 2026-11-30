@@ -1,4 +1,5 @@
 import { useState } from 'react';
+import { Link, useParams } from 'react-router';
 import { DogCard } from '../components/DogCard/DogCard';
 import dogs from '../data/dogs.json';
 import type { Dog } from '../types/Dog';
@@ -94,6 +95,31 @@ export const Dogs = () => {
         </select>
       </div>
       {getDogsList()}
+    </section>
+  );
+};
+
+export const DogDetails = () => {
+  const { id } = useParams();
+  const dog = dogs.find((dog) => dog.id === Number(id));
+
+  if (!dog) {
+    return (
+      <section>
+        <h1>Nie znaleziono rasy</h1>
+        <p>Rasa o podanym identyfikatorze nie istnieje.</p>
+        <Link to="/dogs">Wróć do listy ras</Link>
+      </section>
+    );
+  }
+
+  return (
+    <section>
+      <h1>{dog.name}</h1>
+      <p>Waga: {dog.weightKg} kg</p>
+      <p>Cena: {dog.pricePln} PLN</p>
+      <p>{dog.description}</p>
+      <Link to="/dogs">Wróć do listy ras</Link>
     </section>
   );
 };
