@@ -8,11 +8,21 @@ import './Dogs.css';
 export const Dogs = () => {
   const [searchTerm, setSearchTerm] = useState('');
   const [sortOrder, setSortOrder] = useState<SortOrderType>(SortOrderType.DEFAULT);
+  const [size, setSize] = useState('all');
   const dogList: Dog[] = dogs;
 
-  const filteredDogs = dogList.filter((dog) =>
-    dog.name.toLowerCase().includes(searchTerm.trim().toLowerCase())
-  );
+  const filteredDogs = dogList.filter((dog) => {
+    const inputValue = dog.name
+      .toLowerCase()
+      .includes(searchTerm.trim().toLowerCase());
+    const filterValue =
+      size === 'all' ||
+      (size === 'small' && dog.weightKg <= 5) ||
+      (size === 'medium' && dog.weightKg > 5 && dog.weightKg <= 10) ||
+      (size === 'large' && dog.weightKg > 10);
+
+    return inputValue && filterValue;
+  });
 
   const getSortedDogs = (list: Dog[]) => {
     switch (sortOrder) {
@@ -68,6 +78,19 @@ export const Dogs = () => {
           <option value={SortOrderType.NAME_ASC}>Nazwa A–Z</option>
           <option value={SortOrderType.PRICE_ASC}>Cena od najniższej</option>
           <option value={SortOrderType.PRICE_DESC}>Cena od najwyższej</option>
+        </select>
+      </div>
+      <div className="dogs-search">
+        <label htmlFor="dog-size">Wielkość psa</label>
+        <select
+          id="dog-size"
+          value={size}
+          onChange={(event) => setSize(event.target.value)}
+        >
+          <option value="all">Wszystkie</option>
+          <option value="small">Małe (do 5 kg)</option>
+          <option value="medium">Średnie (powyżej 5 do 10 kg)</option>
+          <option value="large">Duże (powyżej 10 kg)</option>
         </select>
       </div>
       {getDogsList()}
