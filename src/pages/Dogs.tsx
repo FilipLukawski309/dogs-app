@@ -1,5 +1,5 @@
 import { useState } from 'react';
-import { Link, useParams } from 'react-router';
+import { Link, useParams, useSearchParams } from 'react-router';
 import { DogCard } from '../components/DogCard/DogCard';
 import dogs from '../data/dogs.json';
 import type { Dog } from '../types/Dog';
@@ -8,9 +8,16 @@ import './Dogs.css';
 
 export const Dogs = () => {
   const [searchTerm, setSearchTerm] = useState('');
-  const [sortOrder, setSortOrder] = useState<SortOrderType>(SortOrderType.DEFAULT);
-  const [size, setSize] = useState('all');
+  const [searchParams, setSearchParams] = useSearchParams();
+  const sortOrder = searchParams.get('sort') || SortOrderType.DEFAULT;
+  const size = searchParams.get('size') || 'all';
   const dogList: Dog[] = dogs;
+
+  const updateSearchParams = (name: string, value: string) => {
+    const params = new URLSearchParams(searchParams);
+    params.set(name, value);
+    setSearchParams(params);
+  };
 
   const filteredDogs = dogList.filter((dog) => {
     const inputValue = dog.name
@@ -73,7 +80,7 @@ export const Dogs = () => {
         <select
           id="dog-sort"
           value={sortOrder}
-          onChange={(event) => setSortOrder(event.target.value as SortOrderType)}
+          onChange={(event) => updateSearchParams('sort', event.target.value)}
         >
           <option value={SortOrderType.DEFAULT}>Domyślnie</option>
           <option value={SortOrderType.NAME_ASC}>Nazwa A–Z</option>
@@ -86,7 +93,7 @@ export const Dogs = () => {
         <select
           id="dog-size"
           value={size}
-          onChange={(event) => setSize(event.target.value)}
+          onChange={(event) => updateSearchParams('size', event.target.value)}
         >
           <option value="all">Wszystkie</option>
           <option value="small">Małe (do 5 kg)</option>
