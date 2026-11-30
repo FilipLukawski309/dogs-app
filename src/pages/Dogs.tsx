@@ -6,7 +6,16 @@ import type { Dog } from '../types/Dog';
 import { SortOrderType } from '../types/SortOrder';
 import './Dogs.css';
 
-export const Dogs = () => {
+type DogsProps = {
+  favoriteCount: number;
+};
+
+type DogDetailsProps = {
+  favoriteIds: number[];
+  onToggleFavorite: (id: number) => void;
+};
+
+export const Dogs = ({ favoriteCount }: DogsProps) => {
   const [searchTerm, setSearchTerm] = useState('');
   const [searchParams, setSearchParams] = useSearchParams();
   const sortOrder = searchParams.get('sort') || SortOrderType.DEFAULT;
@@ -65,6 +74,7 @@ export const Dogs = () => {
     <section>
       <h1>Rasy psów</h1>
       <p>Poznaj rasy psów oraz ich najważniejsze cechy.</p>
+      <p aria-live="polite">Ulubione rasy: {favoriteCount}</p>
       <div className="dogs-search">
         <label htmlFor="dog-search">Wyszukaj rasę</label>
         <input
@@ -106,7 +116,7 @@ export const Dogs = () => {
   );
 };
 
-export const DogDetails = () => {
+export const DogDetails = ({ favoriteIds, onToggleFavorite }: DogDetailsProps) => {
   const { id } = useParams();
   const dog = dogs.find((dog) => dog.id === Number(id));
 
@@ -126,6 +136,13 @@ export const DogDetails = () => {
       <p>Waga: {dog.weightKg} kg</p>
       <p>Cena: {dog.pricePln} PLN</p>
       <p>{dog.description}</p>
+      <button
+        className="favorite-button"
+        type="button"
+        onClick={() => onToggleFavorite(dog.id)}
+      >
+        {favoriteIds.includes(dog.id) ? 'Usuń z ulubionych' : 'Dodaj do ulubionych'}
+      </button>
       <Link to="/dogs">Wróć do listy ras</Link>
     </section>
   );
