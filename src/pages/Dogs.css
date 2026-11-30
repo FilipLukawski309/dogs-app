@@ -10,7 +10,8 @@
   font-weight: bold;
 }
 
-.dogs-search input {
+.dogs-search input,
+.dogs-search select {
   width: 100%;
   padding: 12px;
   font: inherit;
